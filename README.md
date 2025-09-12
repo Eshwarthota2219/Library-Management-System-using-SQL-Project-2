@@ -545,8 +545,9 @@ This project demonstrates the application of SQL skills in creating and managing
 
 ## Author - Thota Eshwar
 
-This project showcases SQL skills essential for database management and analysis. For more content on SQL and data analysis, connect with me through the following channels:
+This project showcases SQL skills essential for database management and analysis.
 
+## Connect With Me
 -Email*:eshwarthota2211@gamil.com
 -LinkedIn: Connect with me professionally
 -https://www.linkedin.com/in/eshwar-thota-162a08327/
